@@ -6,10 +6,10 @@ Code for **Visibility-Guided RGB-D Point Selection for 3D Object Localization an
 
 The [localization guide](localization/README.md) covers box-prompted MobileSAM inference, signed visibility checks, point ownership, XYZ estimation and paired evaluation. The [view index](localization/views.csv) identifies the RealSense frames and object tracks. The two view sets observe the same 768 object placements in 80 scenes.
 
-To check Table 3 with Python and NumPy, supply the ZIP distributed as Supplementary Data 1 with the manuscript.
+[Supplementary Data 1](data/README.md) contains the derived measurements and fixed-bank contrasts. To check Table 3 with Python and NumPy, run the following command from the repository root.
 
 ```sh
-python localization/reproduce_metrics.py /path/to/Supplementary_Data_1.zip
+python localization/reproduce_metrics.py data/Supplementary_Data_1.zip
 ```
 
 The guide also describes how to run the estimator directly from GraspNet recordings and compare the results with the archived estimates. Object identities and visible boxes come from the annotations. The localization experiment estimates translation in the table frame. The grasp analysis below uses separate simulation records.
